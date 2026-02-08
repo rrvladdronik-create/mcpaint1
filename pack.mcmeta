@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "description": "Create custom paintings!\nBy Eroxen.",
+    "min_format": [
+      75,
+      0
+    ],
+    "max_format": 75
+  }
+}
